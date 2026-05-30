@@ -1,0 +1,85 @@
+package Abstract;
+//Abstract parent class
+abstract class Employee {
+    
+    String name;
+    int id;
+    
+    //Constructor
+    Employee(String n, int id){
+        this.name = n;
+        this.id = id;
+    }
+    
+    //Abstract method
+    abstract double calculateSalary();
+    
+    //Normal method
+    public void displayInfo(){
+        System.out.println("Name : " + name);
+        System.out.println("ID : " +id);
+    }   
+}
+
+// Full-time employee class(child)
+public class FullTimeEmployee extends Employee {
+
+    double monthlySalary;
+
+    //Constructor
+    public FullTimeEmployee(String n, int id, double ms) {
+        super(n, id);
+        this.monthlySalary = ms;
+    }
+    
+    //Override abstract method
+    @Override
+    double calculateSalary() {
+        double Salary = monthlySalary;
+       return Salary;
+    }
+}
+
+//Part-time employee class(child)
+public class PartTimeEmployee extends Employee {
+    
+    int hoursWorked;
+    double ratePerHour;
+
+    //Constructor
+    public PartTimeEmployee(String n, int id, int hw, double rate) {
+        super(n, id);
+        this.hoursWorked = hw;
+        this.ratePerHour = rate;
+    }
+
+    //Override abstract method
+    @Override
+    double calculateSalary() {
+       double Salary = hoursWorked * ratePerHour;
+       return Salary;
+    }
+}
+
+//Main class
+public class Main {
+
+    public static void main(String[] args) {
+
+        //Display full-time employee info
+        FullTimeEmployee f = new FullTimeEmployee("John", 101, 25000.0);
+       
+        System.out.println("Full-Time Employee");
+        f.displayInfo();
+        System.out.println("Full Time : " + f.calculateSalary());
+        
+        //Display part-time employee info
+       
+        System.out.println("\nPart-Time Employee");
+        PartTimeEmployee p = new PartTimeEmployee("Jerico", 102, 7, 2000.0);
+        
+        p.displayInfo();
+        System.out.println("Part Time : " + p.calculateSalary());
+    }
+    
+}
