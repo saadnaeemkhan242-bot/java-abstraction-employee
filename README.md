@@ -36,5 +36,5 @@ system using core Object-Oriented Programming principles.
 - Salary: 14000.0
 
 ##Tech
--Java
--NetBeans IDE 8.2
+- Java
+- NetBeans IDE 8.2
