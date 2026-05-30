@@ -24,15 +24,15 @@ system using core Object-Oriented Programming principles.
 | PartTimeEmployee | Hours worked × rate per hour |
 
 ## Sample Output
-Full-Time Employee
-Name: Saad
-ID: 101
-Salary: 25000.0
+- Full-Time Employee
+- Name: Saad
+- ID: 101
+- Salary: 25000.0
 
-Part-Time Employee
-Name: John
-ID: 102
-Salary: 14000.0
+- Part-Time Employee
+- Name: John
+- ID: 102
+- Salary: 14000.0
 
 ##Tech
 -Java
